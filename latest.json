@@ -1,33 +1,33 @@
 {
   "source_url": "https://www.medscinet.com/Belport/default.aspx?lan=1&avd=6",
-  "scraped_at_utc": "2026-11-30T14:35:55+00:00",
+  "scraped_at_utc": "2026-12-01T05:04:20+00:00",
   "rows": [
     {
       "Geriatrikenhet": "Dalengeriatriken",
-      "Uppdaterad senast": "2026-11-30 15:03",
+      "Uppdaterad senast": "2026-11-30 15:42",
       "Lediga vårdplatser": "0",
       "Väntande godkända remisser": "8",
       "Meddelande": "Vänligen ring bakjour när akuta remisser skickas på jourtid. Har enbart en plats för pat med Covid. Fax: 08-58700008 (OBS! Ring bakjour innan remiss skickas/faxas). Capio Geriatrik Dalen"
     },
     {
       "Geriatrikenhet": "Danderydsgeriatriken",
-      "Uppdaterad senast": "2026-11-30 15:06",
+      "Uppdaterad senast": "2026-11-30 20:21",
       "Lediga vårdplatser": "0",
       "Väntande godkända remisser": "0",
       "Meddelande": "Inget geografiskt upptagningsområde för slutenvården. Vi vårdar sköra äldre med behov av både akutsjukhusets resurser och det geriatriska teamet. Disponibla vårdplatser gäller både avd 32/GAVA och avd 37. Efter kl 21 sker inläggningar via medicinakuten."
     },
     {
       "Geriatrikenhet": "Erstageriatriken",
-      "Uppdaterad senast": "2026-11-30 14:45",
-      "Lediga vårdplatser": "0",
+      "Uppdaterad senast": "2026-12-01 04:57",
+      "Lediga vårdplatser": "1",
       "Väntande godkända remisser": "8",
       "Meddelande": "Innan akut inläggning kontaktas bakjour på tel. 08-714 68 17. Intagssamordnare nås vardagar mellan 8-16 på tel. 08-714 68 22. Jourtid prioriteras patienter från akut och ambulans. Mer om oss: Ersta Geriatrik"
     },
     {
       "Geriatrikenhet": "Handengeriatriken",
-      "Uppdaterad senast": "2026-11-30 11:22",
+      "Uppdaterad senast": "2026-11-30 15:53",
       "Lediga vårdplatser": "0",
-      "Väntande godkända remisser": "7",
+      "Väntande godkända remisser": "14",
       "Meddelande": "Remisser från hemmet, SÄBO och ambulanser prioriteras. Fax: 08-58700611. Capio Geriatrik Handen"
     },
     {
@@ -39,7 +39,7 @@
     },
     {
       "Geriatrikenhet": "Jakobsbergsgeriatriken",
-      "Uppdaterad senast": "2026-11-30 15:17",
+      "Uppdaterad senast": "2026-11-30 19:13",
       "Lediga vårdplatser": "0",
       "Väntande godkända remisser": "5",
       "Meddelande": ""
@@ -53,29 +53,29 @@
     },
     {
       "Geriatrikenhet": "Nackageriatriken",
-      "Uppdaterad senast": "2026-11-30 15:32",
+      "Uppdaterad senast": "2026-12-01 03:01",
       "Lediga vårdplatser": "0",
-      "Väntande godkända remisser": "3",
+      "Väntande godkända remisser": "6",
       "Meddelande": "Endast få enkelrum på kliniken. Vid inläggning från akutmottagning önskas alltid telefonsamtal. Capio Geriatrik Nacka"
     },
     {
       "Geriatrikenhet": "Nynäshamnsgeriatriken",
-      "Uppdaterad senast": "2026-11-30 07:14",
-      "Lediga vårdplatser": "1",
+      "Uppdaterad senast": "2026-11-30 19:11",
+      "Lediga vårdplatser": "0",
       "Väntande godkända remisser": "1",
       "Meddelande": "Remisser från hemmet, SÄBO och ambulanser prioriteras. Fax 08-520 173 81. Capio Geriatrik Nynäshamn"
     },
     {
       "Geriatrikenhet": "Sabbatsbergsgeriatriken",
-      "Uppdaterad senast": "2026-11-30 10:29",
+      "Uppdaterad senast": "2026-12-01 01:29",
       "Lediga vårdplatser": "1",
-      "Väntande godkända remisser": "5",
+      "Väntande godkända remisser": "3",
       "Meddelande": "Bakjourskontakt 08-12338164 vid akut inläggning. Välkomna med remisser till Intaget Sabbatsbergsgeriatriken i Take Care."
     },
     {
       "Geriatrikenhet": "Sollentunageriatriken",
-      "Uppdaterad senast": "2026-11-30 14:18",
-      "Lediga vårdplatser": "0",
+      "Uppdaterad senast": "2026-12-01 06:02",
+      "Lediga vårdplatser": "1",
       "Väntande godkända remisser": "",
       "Meddelande": "Välkommen att remittera till oss via remiss i Take Care. För akuta inläggningar kontakta vår bakjour på telefon. Om remiss behöver faxas är faxnummer 08-51820007. Se mer information om oss via länken: Capio Geriatrik Sollentuna"
     },
@@ -95,9 +95,9 @@
     },
     {
       "Geriatrikenhet": "Södertäljegeriatriken",
-      "Uppdaterad senast": "2026-11-30 12:41",
+      "Uppdaterad senast": "2026-12-01 05:45",
       "Lediga vårdplatser": "0",
-      "Väntande godkända remisser": "0",
+      "Väntande godkända remisser": "1",
       "Meddelande": "Direktintag dygnet runt till enkelrum! Från akutmottagning, ambulans, SÄBO, primärvård (efter kontakt med geriatrikkonsult/bakjour, tel. : 08 1232 5599)."
     },
     {
